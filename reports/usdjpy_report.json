@@ -1,30 +1,23 @@
 {
   "pair": "USD/JPY (ドル円)",
-  "latest_date": "2026-12-02",
-  "price": 160.743,
-  "change_pct": 0.709,
-  "sma20": 159.1976,
-  "sma50": 158.4255,
-  "sma200": 159.0434,
+  "latest_date": "2026-12-03",
+  "price": 160.628,
+  "change_pct": -0.051,
+  "sma20": 159.3095,
+  "sma50": 158.4721,
+  "sma200": 159.0654,
   "trend": "レンジ/方向感なし",
-  "rsi14": 68.15,
+  "rsi14": 66.78,
   "rsi_status": "中立",
-  "macd": 0.45603,
-  "macd_signal": 0.39264,
+  "macd": 0.51002,
+  "macd_signal": 0.41569,
   "macd_status": "強気(MACD > シグナル)",
-  "atr14": 0.8689,
-  "bollinger_upper": 160.6859,
-  "bollinger_lower": 157.7093,
-  "period_high_60d": 160.851,
+  "atr14": 0.8874,
+  "bollinger_upper": 160.8661,
+  "bollinger_lower": 157.7529,
+  "period_high_60d": 161.46,
   "period_low_60d": 153.306,
   "recent_candles": [
-    {
-      "date": "2026-11-19",
-      "open": 159.372,
-      "high": 159.966,
-      "low": 159.279,
-      "close": 159.381
-    },
     {
       "date": "2026-11-20",
       "open": 159.713,
@@ -83,10 +76,17 @@
     },
     {
       "date": "2026-12-02",
-      "open": 160.774,
-      "high": 160.851,
-      "low": 160.647,
-      "close": 160.743
+      "open": 160.718,
+      "high": 161.46,
+      "low": 160.524,
+      "close": 160.71
+    },
+    {
+      "date": "2026-12-03",
+      "open": 160.76,
+      "high": 161.045,
+      "low": 160.483,
+      "close": 160.628
     }
   ]
 }
