@@ -1,30 +1,23 @@
 {
   "pair": "EUR/JPY (ユーロ円)",
-  "latest_date": "2026-12-15",
-  "price": 173.72,
-  "change_pct": -0.2,
-  "sma20": 174.3975,
-  "sma50": 175.8704,
-  "sma200": 182.0043,
+  "latest_date": "2026-12-16",
+  "price": 173.945,
+  "change_pct": 0.096,
+  "sma20": 174.3309,
+  "sma50": 175.7877,
+  "sma200": 181.9565,
   "trend": "下降トレンド",
-  "rsi14": 40.76,
+  "rsi14": 42.55,
   "rsi_status": "中立",
-  "macd": -0.56799,
-  "macd_signal": -0.63304,
+  "macd": -0.55304,
+  "macd_signal": -0.6163,
   "macd_status": "強気(MACD > シグナル)",
-  "atr14": 1.039,
-  "bollinger_upper": 175.4986,
-  "bollinger_lower": 173.2964,
+  "atr14": 1.0082,
+  "bollinger_upper": 175.3487,
+  "bollinger_lower": 173.3131,
   "period_high_60d": 180.753,
   "period_low_60d": 173.289,
   "recent_candles": [
-    {
-      "date": "2026-12-02",
-      "open": 174.501,
-      "high": 175.469,
-      "low": 174.35,
-      "close": 174.499
-    },
     {
       "date": "2026-12-03",
       "open": 174.182,
@@ -83,10 +76,17 @@
     },
     {
       "date": "2026-12-15",
-      "open": 173.734,
-      "high": 173.96,
-      "low": 173.599,
-      "close": 173.72
+      "open": 173.76,
+      "high": 174.269,
+      "low": 173.566,
+      "close": 173.778
+    },
+    {
+      "date": "2026-12-16",
+      "open": 174.024,
+      "high": 174.169,
+      "low": 173.812,
+      "close": 173.945
     }
   ]
 }
