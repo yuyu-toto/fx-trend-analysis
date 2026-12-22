@@ -1,30 +1,23 @@
 {
   "pair": "EUR/USD (ユーロドル)",
-  "latest_date": "2026-12-21",
-  "price": 1.0701,
-  "change_pct": -0.277,
-  "sma20": 1.0837,
-  "sma50": 1.1023,
-  "sma200": 1.1416,
+  "latest_date": "2026-12-22",
+  "price": 1.0708,
+  "change_pct": 0.255,
+  "sma20": 1.0826,
+  "sma50": 1.1013,
+  "sma200": 1.1412,
   "trend": "下降トレンド",
-  "rsi14": 32.08,
+  "rsi14": 34.39,
   "rsi_status": "中立",
-  "macd": -0.00922,
-  "macd_signal": -0.00876,
+  "macd": -0.00923,
+  "macd_signal": -0.00888,
   "macd_status": "弱気(MACD < シグナル)",
-  "atr14": 0.0073,
-  "bollinger_upper": 1.1018,
-  "bollinger_lower": 1.0657,
+  "atr14": 0.0071,
+  "bollinger_upper": 1.1016,
+  "bollinger_lower": 1.0637,
   "period_high_60d": 1.1378,
   "period_low_60d": 1.0668,
   "recent_candles": [
-    {
-      "date": "2026-12-08",
-      "open": 1.0873,
-      "high": 1.0878,
-      "low": 1.0837,
-      "close": 1.0871
-    },
     {
       "date": "2026-12-09",
       "open": 1.0865,
@@ -83,10 +76,17 @@
     },
     {
       "date": "2026-12-21",
-      "open": 1.0669,
+      "open": 1.0678,
+      "high": 1.072,
+      "low": 1.0671,
+      "close": 1.0681
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1.0708,
       "high": 1.0722,
-      "low": 1.0669,
-      "close": 1.0701
+      "low": 1.0678,
+      "close": 1.0708
     }
   ]
 }
